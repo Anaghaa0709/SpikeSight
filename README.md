@@ -1,10 +1,17 @@
 # SpikeSight
-Winter project Under BCS@IITK
+**Winter Project Under BCS@IITK**
 
-##Instructions for submission:
-1. Do not submit the assignmnets via File upload on the github, you should use only Git bash for submission (Don't even attempt, we will get to know ^_^)
-2. For eaach week's assignmnet there will be a folder  ,eg.   Week-0, submit the assignmnet there.
-3. Before submitting make a folder in this format -> < Name >_< Roll Number >_Week0  ,eg.    Soham_251065_Week0 (for Week0 ofc).
-4. Put all your files in your folder only not outside.
-5. The commit message for the submissions should be ->  "Submission for Week0 < Name > < Rollnumber >"  ,eg.   "Submission for Week0 AyushShukla 240244"
+## Instructions for Submission
 
+1. Do not submit the assignments via file upload on GitHub. You should use only Git Bash for submission. (Don't even attempt it; we'll know! ^_^)
+
+2. For each week's assignments, there will be a folder, e.g., `Week-0`. Submit your assignments there.
+
+3. Before submitting, create a folder in the following format: `<Name>_<Roll Number>_Week-0`, e.g., `Soham_251065_Week-0` (for Week-0, of course).
+
+4. Put all your files inside your folder, not outside it.
+
+5. The commit message for submissions should be:
+   `"Submission for Week-0 <Name> <Roll Number>"`
+
+   e.g., `"Submission for Week-0 Soham 251065"`
