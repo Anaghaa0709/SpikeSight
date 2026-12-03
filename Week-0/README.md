@@ -1,0 +1,1 @@
+Upload your week 0 assignments in this folder.
